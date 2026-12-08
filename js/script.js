@@ -30,16 +30,16 @@ light.addEventListener("click", ()=>{
     infoSubHeading.className = "font-normal text-[16px] text-[#756C82]"
 
     namtaLabel.className = "font-semibold text-[16px] text-[#252136] pt-10"
-    namtaInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]"
+    namtaInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#252136]"
 
     ageLabel.className = "font-semibold text-[16px] text-[#252136] pt-10"
-    ageInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]"
+    ageInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#252136]"
 
     areaLabel.className = "font-semibold text-[16px] text-[#252136] pt-10"
-    areaInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]"
+    areaInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#252136]"
 
     salaryLabel.className = "font-semibold text-[16px] text-[#252136] pt-10"
-    salaryInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]"
+    salaryInput.className = "pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#252136]"
 
     document.body.className = "bg-[#F6F5FA]"
 })
@@ -53,24 +53,19 @@ dark.addEventListener("click", ()=>{
     infoSubHeading.className = "font-normal text-[16px] text-[#756C82]"
 
     namtaLabel.className = "font-semibold text-[16px] text-[#FFFFFF] pt-10"
-    namtaInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#FFFFFF]"
+    namtaInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#FFFFFF]"
 
     ageLabel.className = "font-semibold text-[16px] text-[#FFFFFF] pt-10"
-    ageInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#FFFFFF]"
+    ageInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#FFFFFF]"
 
     areaLabel.className = "font-semibold text-[16px] text-[#FFFFFF] pt-10"
-    areaInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#FFFFFF]"
+    areaInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#FFFFFF]"
 
     salaryLabel.className = "font-semibold text-[16px] text-[#FFFFFF] pt-10"
-    salaryInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#FFFFFF]"
+    salaryInput.className = "pl-3.5 py-3.5 bg-[#000000] border border-[#2D2D2D] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] placeholder:text-[#756C82] text-[#FFFFFF]"
 
     document.body.className = "bg-[#000000]"
 })
-
-
-
-
-
 
 let namtaLabel = document.getElementById("namtaLabel")
 let namtaInput = document.getElementById("namtaInput")
