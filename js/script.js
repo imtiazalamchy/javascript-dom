@@ -4,10 +4,21 @@ let titleHeading = document.getElementById("titleHeading")
 let infoCard = document.getElementById("infoCard")
 let infoHeading = document.getElementById("infoHeading")
 let infoSubHeading = document.getElementById("infoSubHeading")
+let showOrhideTitle = document.getElementById("showOrhideTitle")
+let hide = document.getElementById("hide")
+let show = document.getElementById("show")
 
 
 let activeclass = "py-2 px-4 bg-[#E74E21] font-regular text-[14px] text-[#FFFFFF] rounded-full"
 let normalclass = "py-2 px-4 font-regular text-[14px] text-[#777184]"
+
+hide.addEventListener("click", ()=>{
+    showOrhideTitle.style.display = "none"
+})   
+show.addEventListener("click", ()=>{
+    showOrhideTitle.style.display = ""
+})   
+
 
 
 light.addEventListener("click", ()=>{
@@ -85,10 +96,10 @@ let ageResult = document.getElementById("ageResult")
 ageBtn.addEventListener("click", ()=>{
     if (ageInput.value>=18) {
         ageResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        ageResult.innerText = "U can marry.."      
+        ageResult.innerText = "Green signal! Start looking for a wedding planner.🥳"      
     } else {
         ageResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        ageResult.innerText = "U cannot marry.."
+        ageResult.innerText = "Hold on, kid! Finish your homework first.😴"
     }
 })
 
@@ -102,10 +113,10 @@ let areaResult = document.getElementById("areaResult")
 areaBtn.addEventListener("click", ()=>{
     if (areaInput.value.toLowerCase() === "chittagong") {   
         areaResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        areaResult.innerText = "Found!"   
+        areaResult.innerText = "Aha! True Chatgaiya detected. Welcome, bro!🙌"   
     } else {
         areaResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        areaResult.innerText = "We are looking chittagong people" 
+        areaResult.innerText = "Sorry! Only Chatgaiya VIPs allowed here.😞" 
     }
 })
 
@@ -117,32 +128,8 @@ let salaryResult = document.getElementById("salaryResult")
 salaryBtn.addEventListener ("click", ()=>{
     if (salaryInput.value>=200000) {
         salaryResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        salaryResult.innerText = "U are perfect!" 
+        salaryResult.innerText = "Rich alert! Can I borrow some money?🤑" 
     } else {
         salaryResult.className = "p-3 bg-[#FFE8E1] rounded-sm font-semibold text-[16px] text-[#E74E21] w-fit"
-        salaryResult.innerText = "Looking rich man!" 
+        salaryResult.innerText = "Error 404: Rich person not found." 
 }})
-
-
-
-// 5 X 1 = 5
-
-
-// dark.addEventListener("click", ()=> {
-//     document.body.style.background = "black"
-//     heading.style.color = "white"
-// })
-
-// white.addEventListener("click", ()=> {
-//     document.body.style.background = "white"
-//     heading.style.color = "black"
-// })
-
-// hide.addEventListener("click", ()=> {
-//     headingTwo.style.display = "none"
-// })
-
-// show.addEventListener("click", ()=> {
-//     headingTwo.style.display = ""
-// })
-
