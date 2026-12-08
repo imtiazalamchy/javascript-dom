@@ -3,9 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Document Object Model</title>
+    <link rel="stylesheet" href="src/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+    
 </head>
-<body>
+<body class="bg-[#F6F5FA]">
+
+<!-- HEADER PART START -->
+
+<section class="py-6">
+    <div class="max-w-myContainer mx-auto">
+        
+        <nav class="flex justify-between items-center">
+            <img src="assets/logo.png">
+            <div class="flex items-center p-2 bg-[#FFE8E1] rounded-full gap-x-1">
+                <button id="light" class="py-2 px-4 bg-[#E74E21] font-regular text-[14px] text-[#FFFFFF] rounded-full"><i class="fa-regular fa-lightbulb"></i> Light</button>
+                <button id="dark" class="py-2 px-4 font-regular text-[14px] text-[#777184] "><i class="fa-regular fa-moon"></i> Dark</button>
+            </div>
+        </nav>
+
+    </div>
+</section>
+
+<!-- HEADER PART END -->
+
+<!-- TITLE PART START -->
+
+<section >
+    <div class="max-w-myContainer mx-auto">
+        
+        <div id="title" class="flex flex-col gap-y-2 text-center mt-10 mb-4">
+            <h6 class="font-medium text-[12px] text-[#E74E21] uppercase tracking-[20%]">LET’S GET TO KNOW YOU</h6>
+            <h1 id="titleHeading" class="font-bold text-[40px] text-[#252136]">Your details. All in one place.</h1>
+        </div>
+        <div class="flex gap-x-6 mb-10 justify-center">
+            <button id="showBtn" class="py-2 px-4 bg-[#E74E21] rounded-xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Show Title</button>
+            <button id="hideBtn" class="py-2 px-4 bg-[#E74E21] rounded-xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Hide Title</button>
+        </div>
+        
+    </div>
+</section>
+
+<!-- TITLE PART END -->
+
+<!-- INFO PART START -->
+
+<section >
+    <div class="max-w-myContainer mx-auto">
+        
+        <div id="infoCard" class="p-9 bg-white rounded-3xl border-2 border-[#EAE6F1]">
+
+            <h3 id="infoHeading" class="font-semibold text-[24px] text-[#252136]">Personal information</h3>
+            <h6 id="infoSubHeading" class="font-normal text-[16px] text-[#756C82] ">Enter your information below to get started.</h6>
+
+            <div class="flex justify-between">
+                <div class="flex flex-col gap-y-3">
+                    <label id="namtaLabel" class="font-semibold text-[16px] text-[#252136] pt-10">Namtanumber</label>
+                    <input id="namtaInput" type="number" placeholder="Enter namtanumber" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]" >
+                    <button id="namtaBtn" class="py-3.5 px-6 bg-[#E74E21] rounded-2xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Check Result</button>
+                    <h1 id="namtaResult"></h1>
+                </div>
+                <div class="flex flex-col gap-y-3">
+                    <label id="ageLabel" class="font-semibold text-[16px] text-[#252136] pt-10">Age</label>
+                    <input id="ageInput" type="number" placeholder="Enter your age" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]" >
+                    <button id="ageBtn" class="py-3.5 px-6 bg-[#E74E21] rounded-2xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Can I Marry?</button>
+                    <h1 id="ageResult"></h1>
+                </div>
+                <div class="flex flex-col gap-y-3">
+                    <label id="areaLabel" class="font-semibold text-[16px] text-[#252136] pt-10">Area</label>
+                    <input id="areaInput" type="text" placeholder="Enter your area" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]" >
+                    <button id="areaBtn" class="py-3.5 px-6 bg-[#E74E21] rounded-2xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Check Area</button>
+                    <h1 id="areaResult"></h1>
+                </div>
+                <div class="flex flex-col gap-y-3">
+                    <label id="salaryLabel" class="font-semibold text-[16px] text-[#252136] pt-10">Salary</label>
+                    <input id="salaryInput" type="number" placeholder="Enter your salary" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#E74E21] w-73 placeholder:text-[#756C82] text-[#252136]" >
+                    <button id="salaryBtn" class="py-3.5 px-6 bg-[#E74E21] rounded-2xl text-[#FFFF] w-fit mt-3 hover:bg-[#b8411d] transition-all duration-500">Check Salary</button>
+                    <h1 id="salaryResult"></h1>
+                </div>
+            </div>
+
+        </div>
+
+        
+    </div>
+</section>
+
+<!-- INFO PART END -->
+
+
+
+
+
+<!-- HEADER PART END -->
+<!-- HEADER PART END -->
+<!-- HEADER PART END -->
+<!-- HEADER PART END -->
+    
+    <!-- <div class="my-myContainer mx-auto mt-20">
+
+        <div class="flex flex-col gap-y-3">
+            <input id="namtaInput" type="text" placeholder="Enter namtanumber" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#6C4BEF] w-73" >
+            <button id="namtaBtn" class="py-3.5 px-6 bg-[#6C4BEF] rounded-2xl text-[#FFFF] w-fit">Check Result</button>
+            <h1 id="namtaResult" class="pb-8 font-semibold text-2xl"></h1>
+        </div>
+        <div class="flex flex-col gap-y-3">
+            <input id="ageInput" type="text" placeholder="Enter your age" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#6C4BEF] w-73" >
+            <button id="ageBtn" class="py-3.5 px-6 bg-[#6C4BEF] rounded-2xl text-[#FFFF] w-fit">Check Age</button>
+            <h1 id="ageResult" class="pb-8 font-semibold text-2xl"></h1>
+        </div>
+        <div class="flex flex-col gap-y-3">
+            <input id="areaInput" type="text" placeholder="Enter your area" class="pl-3.5 py-3.5 bg-[#FCFBFE] border border-[#E4DFEE] rounded-2xl focus:outline-none focus:ring ring-[#6C4BEF] w-73" >
+            <button id="areaBtn" class="py-3.5 px-6 bg-[#6C4BEF] rounded-2xl text-[#FFFF] w-fit">Check Area</button>
+            <h1 id="areaResult" class="pb-8 font-semibold text-2xl"></h1>
+        </div>
+        
+    </div> -->
     
 
 <script src="js/script.js"></script>   
